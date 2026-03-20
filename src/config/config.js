@@ -1,5 +1,5 @@
 function getEnv(key, defaultValue) {
-    let value = process.env[key] || defaultValue;
+    const value = process.env[key] || defaultValue;
     if (!value) {
         throw new Error(`Enviorment Variable ${key} is missing`);
     }
